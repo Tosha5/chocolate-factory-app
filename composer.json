@@ -1,0 +1,27 @@
+{
+    "name": "danil/chocolate-factory-app",
+    "description": "Пример проекта шоколадной фабрики на базе danil/chocolate-factory",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "danil/chocolate-factory": "^1.0"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Tosha5/lw5/chocolate-factory-lib"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "scripts": {
+        "demo": "php bin/demo.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
